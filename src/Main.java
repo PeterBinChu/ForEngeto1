@@ -10,5 +10,16 @@ public class Main {
             // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
             System.out.println("i = " + i);
         }
+        Movie movie1 = new Movie();
+        Movie movie2, movie3;
+        movie2 = new Movie();
+        movie3 = new Movie();
+
+        movie1.setTitle("Lord of the Rings");
+        movie1.setYearOfRelease(2001);
+        movie2.setTitle("Amélie z Montmartru");
+        System.out.println(movie1.getTitle()
+                +" byl uvolněn v roce "
+                +movie1.getYearOfRelease()+".");
     }
 }
